@@ -244,6 +244,19 @@ def keys(self):
 
 ---
 
+## When not to apply
+
+1. **Generated code.** The split is erased on the next generation, and the diff becomes noise.
+2. **Data modules.** Schemas, migrations, codecs and enforced tables stay large and flat. Splitting them adds a layer without lowering coupling.
+3. **Functional languages.** The rules come from Python practice. Splitting by responsibility and hiding internals run against composition and pattern matching.
+4. **A large monolith.** A literal move that does not change the boundaries leaves the central units where they are and adds edges. In sqlmap the edges went from 804 to 881, and total complexity from 118 to 139.
+5. **A single file or a small script.** Splitting adds steps and fragility in import paths for no gain.
+6. **Hot performance loops.** An extra layer, or a lookup in a dispatch table, costs.
+7. **Tests and fixtures.** They cross unit boundaries on purpose. In python-diskcache the literal move broke `mock.patch`, and two test lines had to change.
+8. **A conflict that has to be said.** Re-exporting to keep the old names preserves the same centre that rule 3 tries to reduce. If the goal is less central dependency, the old names have to be removed, not shimmed.
+9. **Rule 4 is not for every case.** A table loses the evaluation order and the coverage check that `if`/`match` gives you.
+10. **The point.** The value is in measuring before and after and reverting when it gets worse, not in applying the five rules literally.
+
 ## What the rule does not cover
 
 - It does not fix bugs.

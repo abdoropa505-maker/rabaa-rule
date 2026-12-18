@@ -53,6 +53,10 @@ Full tables, the verification steps and the numbers that got worse: [EVIDENCE.en
 
 `roleclass/` holds a single-file Python tool that classifies every function by the role it plays — `io`, `logic`, `validate`, `errors`, `cli_output`, `setup` — and points at the files that mix too many roles. On youtube-dl it classified 89.2% of production functions and left 10.8% unclassified. The tool is experimental: its limits are in `roleclass/README.md`, and the full run is in [EXPERIMENT-youtube-dl.en.md](EXPERIMENT-youtube-dl.en.md).
 
+## When not to apply
+
+Generated code, data modules, functional languages, a monolith moved without changing its boundaries, a single-file script, hot performance loops, tests and fixtures. The list, with the numbers behind it, is in [RULE.en.md](RULE.en.md#when-not-to-apply).
+
 ## Try it on your project
 
 1. **Measure first.** Run the measurement on the code as it is and keep the output.
@@ -156,6 +160,10 @@ Open an issue on this repository with what you measured on your own project, bef
 ## الأداة — رباع رول كلاس / Rabaa RoleClass
 
 مجلد `roleclass/` فيه أداة بايثون من ملف واحد تصنّف كل دالة حسب دورها — `io` و`logic` و`validate` و`errors` و`cli_output` و`setup` — وتشير إلى الملفات التي تخلط أدوارًا كثيرة. على youtube-dl صنّفت 89.2% من دوال كود الإنتاج، و10.8% بقيت «مش عارف». الأداة تجريبية: قيودها في `roleclass/README.md`، والتجربة الكاملة في [EXPERIMENT-youtube-dl.ar.md](EXPERIMENT-youtube-dl.ar.md).
+
+## امتى ما تطبقهاش
+
+الكود المولَّد آليًا، ووحدات البيانات، واللغات الوظيفية، والمونوليث المنقول من غير تغيير حدوده، والملف الواحد، وحلقات الأداء الحرجة، والاختبارات والـfixtures. القائمة كاملة بأرقامها في [RULE.ar.md](RULE.ar.md).
 
 ## جرّبها على مشروعك
 
