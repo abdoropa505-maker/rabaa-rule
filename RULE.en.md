@@ -2,6 +2,8 @@
 
 Idea and project by Abdelrahman Rabaa. Version 0.1, December 2026.
 
+English | [العربية](RULE.ar.md)
+
 The examples below are written for Python. The rules are about units and dependencies, so they apply to other languages in the same shape.
 
 ---

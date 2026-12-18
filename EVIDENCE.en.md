@@ -2,6 +2,8 @@
 
 Three experiments on open-source projects, December 2026. All work was done on local clones. No pull request was sent to any upstream repository, and no project of the author's was touched.
 
+English | [العربية](EVIDENCE.ar.md)
+
 ## Method
 
 The same measurement script ran before and after each change, on the same clone:

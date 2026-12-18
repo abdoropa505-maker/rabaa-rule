@@ -2,6 +2,8 @@
 
 Idea and project by Abdelrahman Rabaa. December 2026.
 
+English | [العربية](EXPERIMENT-youtube-dl.ar.md)
+
 ## The project
 
 `ytdl-org/youtube-dl` — 903 Python files, 3535 functions (3067 in production code, 468 in tests), and the largest file, `extractor/youtube.py`, at 4513 lines.
