@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # رباع رول كلاس — Rabaa RoleClass
 
 أداة بايثون تصنّف كل دالة حسب الدور الذي تلعبه، ثم تشير إلى الملفات التي تخلط أدوارًا كثيرة، وهي المرشحة للتقسيم. الاسم من «قاعدة رباع لتنظيم الأكواد».
@@ -82,3 +84,5 @@ python roleclass.py ~/src/mypkg --md report.md --json out.json --top 10
 python roleclass.py --selftest      # 14 دالة اصطناعية، كلها يجب أن تنجح
 python -m pytest test_roleclass.py -q
 ```
+
+</div>
