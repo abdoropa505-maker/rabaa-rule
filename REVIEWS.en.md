@@ -1,3 +1,5 @@
+> **Note on version 2.0:** this document describes the 1.0 experiments, when there were five rules. After testing on seven projects, three of those rules were removed (split the function, split the file, reduce central dependency). The measurements below are still valid as measurements — the rules built on them are no longer published in 2.0. The new test table is in [EVIDENCE.en.md](EVIDENCE.en.md).
+
 # Reviews — what v1.0 changed
 
 Three outside models reviewed the rule at version 0.1. Below are their main points, their rating, and what changed in v1.0 because of them. The ratings are theirs; we did not argue with them.
