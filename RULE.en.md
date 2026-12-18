@@ -1,10 +1,40 @@
 # The Rabaa Rule — the five rules in detail
 
-Idea and project by Abdelrahman Rabaa. Version 0.1, December 2026.
+Idea and project by Abdelrahman Rabaa. Version 1.0, December 2026.
 
 English | [العربية](RULE.ar.md)
 
 The examples below are written for Python. The rules are about units and dependencies, so they apply to other languages in the same shape.
+
+---
+
+## How this is meant to be read
+
+These are refactoring principles, not universal laws. Version 1.0 collects what the experiments supported and what they did not. The new part is the measurement protocol.
+
+**The general principle.** Change the structure only when the result lowers the cost of understanding, changing, testing or extending it, without adding complexity or slowing it down. If you cannot measure the improvement, do not make the change.
+
+**Working definitions**
+
+- **Unit** — the file, function or package, depending on the language.
+- **Responsibility** — one reason to change, taken from the project itself: its help sections, its option groups, its public API.
+- **Cohesion** — the share of symbols that are used together.
+- **When a rule counts as a success** — by the measurements below, before and after, on the same project.
+
+**When to stop.** Leave it as it is when a large unit is already cohesive. One cohesive unit is better than five artificial ones, and every added layer carries a maintenance cost.
+
+## Measurements
+
+Run before and after, on the same clone:
+
+- lines in the largest file, lines in the longest function
+- cyclomatic complexity: max, mean, total; decision points
+- number of functions and files, lines in the project
+- dependency edges, modules importing one file, and the direction of the dependencies: no cycles, and layers that point one way
+- how many files you have to read to change one feature
+- the cost of the layers the change adds
+- performance on a hot path, when the change touches one
+- test results, and a byte comparison of program output
 
 ---
 
@@ -90,7 +120,7 @@ The move was literal: the same statements, four spaces less indentation, no logi
 
 ## 2. Split the file
 
-**The rule.** A file that holds more than one coherent part becomes more than one file. Code moves as it is.
+**The rule.** A file that holds more than one coherent part becomes more than one file. Preserve observable behaviour, and change no logic unrelated to the change; import paths, visibility and initialisation may change.
 
 **Before**
 
@@ -136,7 +166,7 @@ Two lines in the tests changed: `mock.patch("diskcache.core.open")` became `mock
 
 ## 3. Reduce central dependency
 
-**The rule.** When most modules import one file, the parts they share move to where they belong, and the modules import from there.
+**The rule.** When most modules import one file, the parts they share move to where they belong, and the modules import from there. The number of importers is not the only measure: dependencies must not form cycles, and layers must point one way.
 
 **Before**
 
