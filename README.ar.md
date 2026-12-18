@@ -64,6 +64,10 @@ English: [README.md](README.md)
 
 الجداول الكاملة وخطوات التحقق والأرقام التي ساءت: [EVIDENCE.ar.md](EVIDENCE.ar.md).
 
+## الأداة — رباع رول كلاس / Rabaa RoleClass
+
+مجلد `roleclass/` فيه أداة بايثون من ملف واحد تصنّف كل دالة حسب دورها — `io` و`logic` و`validate` و`errors` و`cli_output` و`setup` — وتشير إلى الملفات التي تخلط أدوارًا كثيرة. على youtube-dl صنّفت 89.2% من دوال كود الإنتاج، و10.8% بقيت «مش عارف». الأداة تجريبية: قيودها في `roleclass/README.md`، والتجربة الكاملة في [EXPERIMENT-youtube-dl.ar.md](EXPERIMENT-youtube-dl.ar.md).
+
 ## جرّبها على مشروعك
 
 1. **قِس أولًا.** شغّل القياس على الكود كما هو، واحفظ الخرج.
@@ -78,6 +82,8 @@ English: [README.md](README.md)
 - `README.ar.md` / `README.md` — هذه الصفحة
 - `RULE.ar.md` / `RULE.en.md` — كل قاعدة بمثال قبل وبعد
 - `EVIDENCE.ar.md` / `EVIDENCE.en.md` — التجارب الثلاث، والجداول الكاملة، والتحقق، وما لم يتحسن
+- `roleclass/` — أداة رباع رول كلاس: `roleclass.py` و`README.md` و`README.ar.md` و`test_roleclass.py`
+- `EXPERIMENT-youtube-dl.ar.md` / `EXPERIMENT-youtube-dl.en.md` — تجربة الأداة على youtube-dl
 - `LICENSE` — رخصة المشاع الإبداعي نَسب المُصنَّف 4.0 دولي
 
 ## الرخصة

@@ -49,6 +49,10 @@ Before and after are reported together, including the numbers that got worse.
 
 Full tables, the verification steps and the numbers that got worse: [EVIDENCE.en.md](EVIDENCE.en.md).
 
+## The tool — Rabaa RoleClass
+
+`roleclass/` holds a single-file Python tool that classifies every function by the role it plays — `io`, `logic`, `validate`, `errors`, `cli_output`, `setup` — and points at the files that mix too many roles. On youtube-dl it classified 89.2% of production functions and left 10.8% unclassified. The tool is experimental: its limits are in `roleclass/README.md`, and the full run is in [EXPERIMENT-youtube-dl.en.md](EXPERIMENT-youtube-dl.en.md).
+
 ## Try it on your project
 
 1. **Measure first.** Run the measurement on the code as it is and keep the output.
@@ -63,6 +67,8 @@ Full tables, the verification steps and the numbers that got worse: [EVIDENCE.en
 - `README.md` / `README.ar.md` — this page
 - `RULE.en.md` / `RULE.ar.md` — each rule with a before/after example
 - `EVIDENCE.en.md` / `EVIDENCE.ar.md` — the three experiments, the full tables, the verification, and what did not improve
+- `roleclass/` — the Rabaa RoleClass tool: `roleclass.py`, `README.md`, `README.ar.md`, `test_roleclass.py`
+- `EXPERIMENT-youtube-dl.en.md` / `EXPERIMENT-youtube-dl.ar.md` — the tool run on youtube-dl
 - `LICENSE` — CC BY 4.0
 
 ## License
