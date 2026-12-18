@@ -67,7 +67,7 @@ Full tables, the verification steps and the numbers that got worse: [EVIDENCE.en
 - `README.md` — this page: English first, Arabic below
 - `RULE.en.md` / `RULE.ar.md` — each rule with a before/after example
 - `EVIDENCE.en.md` / `EVIDENCE.ar.md` — the three experiments, the full tables, the verification, and what did not improve
-- `roleclass/` — the Rabaa RoleClass tool: `roleclass.py`, `README.md`, `README.ar.md`, `test_roleclass.py`
+- `roleclass/` — the Rabaa RoleClass tool: `roleclass.py`, `README.md`, `README.ar.md`, `test_roleclass.py`, `TEST-RESULTS.md`, `example-report.md`
 - `EXPERIMENT-youtube-dl.en.md` / `EXPERIMENT-youtube-dl.ar.md` — the tool run on youtube-dl
 - `LICENSE` — CC BY 4.0
 
@@ -171,7 +171,7 @@ Open an issue on this repository with what you measured on your own project, bef
 - `README.md` — هذه الصفحة: الإنجليزي أولًا ثم العربي
 - `RULE.ar.md` / `RULE.en.md` — كل قاعدة بمثال قبل وبعد
 - `EVIDENCE.ar.md` / `EVIDENCE.en.md` — التجارب الثلاث، والجداول الكاملة، والتحقق، وما لم يتحسن
-- `roleclass/` — أداة رباع رول كلاس: `roleclass.py` و`README.md` و`README.ar.md` و`test_roleclass.py`
+- `roleclass/` — أداة رباع رول كلاس: `roleclass.py` و`README.md` و`README.ar.md` و`test_roleclass.py` و`TEST-RESULTS.md` و`example-report.md`
 - `EXPERIMENT-youtube-dl.ar.md` / `EXPERIMENT-youtube-dl.en.md` — تجربة الأداة على youtube-dl
 - `LICENSE` — رخصة المشاع الإبداعي نَسب المُصنَّف 4.0 دولي
 
