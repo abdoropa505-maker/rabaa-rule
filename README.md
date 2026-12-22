@@ -22,4 +22,4 @@ Every number here is reproducible; the scripts and the versions used are in `EVI
 
 ## License
 
-See [LICENSE](LICENSE).
+The rules and their text are **CC BY 4.0**, full text in [LICENSE](LICENSE): use, change and redistribute them with credit to Abdelrahman Rabaa. The scripts and any code here or added later are **Apache-2.0**, full text in [LICENSE-APACHE](LICENSE-APACHE).
